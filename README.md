@@ -119,6 +119,19 @@ An app for creating Choose Your Own Adventure stories
   ```
 </details>
 
+## Security audits
+
+Audit gems for known security vulnerabilities with:
+
+```sh
+bin/bundler-audit check --update
+
+# With Docker:
+docker compose run --rm app bin/bundler-audit check --update
+```
+
+Audits also run on each push and weekly in GitHub Actions. Application-specific exceptions can be documented in `config/bundler-audit.yml`.
+
 ## Deployment
 
 Capistrano 3.20 (Ruby 4 compatible). From this machine:

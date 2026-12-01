@@ -38,6 +38,9 @@ jobs:
       - name: Set up Ruby dependencies
         run: bundle install
 
+      - name: Audit gems for known security vulnerabilities
+        run: bin/bundler-audit check --update
+
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
