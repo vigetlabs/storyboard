@@ -1,0 +1,27 @@
+name: Weekly security audit
+
+on:
+  schedule:
+    # Mondays at 14:00 UTC (9:00 AM EST / 10:00 AM EDT).
+    - cron: "0 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true
+
+      - name: Check gems against the latest security advisories
+        run: bin/bundler-audit check --update

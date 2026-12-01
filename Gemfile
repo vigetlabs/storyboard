@@ -25,6 +25,7 @@ gem "dragonfly"
 gem "dragonfly-s3_data_store"
 
 group :development, :test do
+  gem 'bundler-audit', require: false
   gem 'pry-rails'
   gem 'rspec-rails', '~> 7.1'
 end
