@@ -11,7 +11,7 @@ set :keep_releases, 5
 set :ssh_options, { forward_agent: true }
 
 set :rbenv_type, :user
-set :rbenv_ruby, "4.0.7"
+set :rbenv_ruby, "4.0.10"
 
 append :linked_files, "config/database.yml", "config/master.key"
 append :linked_dirs,

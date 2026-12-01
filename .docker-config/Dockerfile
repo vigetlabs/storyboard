@@ -1,4 +1,4 @@
-FROM ruby:4.0.7-bookworm
+FROM ruby:4.0.10-bookworm
 
 ENV NODE_VERSION=26.10.0
 ENV YARN_VERSION=1.22.19
