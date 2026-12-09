@@ -153,8 +153,7 @@ GEM
     ethon (0.18.0)
       ffi (>= 1.15.0)
       logger
-    excon (1.7.2)
-      logger
+    excon (1.13.0)
     execjs (2.10.2)
       json (>= 2)
     factory_bot (6.4.4)
