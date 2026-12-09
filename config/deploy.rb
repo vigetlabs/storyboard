@@ -8,21 +8,20 @@ set :branch, "main"
 set :deploy_to, "/var/www/storyboard/production"
 set :keep_releases, 5
 
-set :ssh_options, { forward_agent: true }
+set :ssh_options, {forward_agent: true}
 
-set :rbenv_type, :user
-set :rbenv_ruby, "4.0.10"
+set :bundle_version, 4
 
 append :linked_files, "config/database.yml", "config/master.key"
 append :linked_dirs,
-       "log",
-       "tmp/pids",
-       "tmp/cache",
-       "tmp/sockets",
-       "public/system",
-       "public/uploads",
-       "node_modules",
-       "storage"
+  "log",
+  "tmp/pids",
+  "tmp/cache",
+  "tmp/sockets",
+  "public/system",
+  "public/uploads",
+  "node_modules",
+  "storage"
 
 namespace :deploy do
   desc "Install JS dependencies"
